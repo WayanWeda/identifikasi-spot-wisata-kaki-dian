@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taman Kehati Kaki Dian</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontSize: {
+                        // Sesuaikan ukuran font untuk kenyamanan membaca
+                        'base': ['1.125rem', { lineHeight: '1.75rem' }], // Dari 1rem -> 1.125rem
+                        'lg': ['1.25rem', { lineHeight: '1.875rem' }],  // Dari 1.125rem -> 1.25rem
+                        'xl': ['1.375rem', { lineHeight: '2rem' }],    // Dari 1.25rem -> 1.375rem
+                        '2xl': ['1.5rem', { lineHeight: '2.25rem' }], // Dari 1.5rem -> 1.5rem (tingkatkan line-height)
+                        '3xl': ['1.875rem', { lineHeight: '2.25rem' }], // Untuk heading H2
+                    },
+                    spacing: {
+                        // Sesuaikan spacing jika diperlukan
+                        '8': '2rem',
+                        '12': '3rem',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Gaya tambahan untuk meningkatkan kenyamanan membaca */
+        body {
+            font-family: 'Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+            background-color: #f8fafc; /* Warna latar belakang halus */
+            color: #1e293b; /* Warna teks utama yang lebih gelap untuk kontras */
+        }
+        .article-content {
+            max-width: 70ch; /* Batasi lebar bacaan untuk kenyamanan mata */
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .article-content p {
+            margin-bottom: 1.5rem; /* Ruang lebih antar paragraf */
+            text-align: justify; /* Rata kanan-kiri untuk kenyamanan baca panjang */
+        }
+        .article-content h2 {
+            margin-top: 2.5rem; /* Ruang atas untuk heading H2 */
+            margin-bottom: 1rem;
+            color: #0f172a; /* Warna heading lebih gelap */
+        }
+        .article-content img {
+            @apply my-6 rounded-xl shadow-md w-full max-w-2xl mx-auto; /* Tengahkan gambar, beri bayangan, dan batasi lebar */
+        }
+        .author-info {
+            @apply border-t border-gray-200 pt-6 mt-8 text-base; /* Tingkatkan ukuran font info penulis */
+        }
+        .author-info p {
+            margin-bottom: 0.25rem; /* Ruang antar baris info penulis */
+        }
+        /* Gaya untuk header artikel */
+        .article-header h1 {
+            @apply text-3xl md:text-4xl font-bold text-gray-900 leading-tight mb-4; /* Ukuran font judul lebih besar */
+        }
+        .article-header .meta {
+            @apply text-base text-gray-600; /* Ukuran font meta lebih besar */
+        }
+        /* Gaya untuk card artikel */
+        .article-card {
+            @apply bg-white rounded-2xl shadow-lg overflow-hidden; /* Tampilan card modern */
+        }
+        /* Gaya untuk footer */
+        footer {
+            @apply bg-gray-900 text-gray-300 py-10 mt-12; /* Warna footer lebih gelap */
+        }
+        footer p {
+            @apply text-center text-sm; /* Tengahkan teks footer */
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header Placeholder -->
+    <header class="bg-gradient-to-r from-blue-700 to-emerald-600 text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 py-8 sm:px-6 lg:px-8">
+            <h1 class="text-3xl font-bold tracking-tight">UNKLAB</h1>
+            <p class="mt-2 text-blue-100 font-light">Berita dan Informasi Lingkungan</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 py-10 sm:px-6 lg:px-8">
+        <article class="article-card">
+            <!-- Article Header -->
+            <header class="p-8 pb-6 border-b border-gray-100 bg-gradient-to-br from-gray-50 to-white">
+                <div class="article-header">
+                    <h1 class="text-3xl md:text-4xl font-bold text-gray-900 leading-tight">
+                        Taman Kehati Kaki Dian: Jendela Keanekaragaman Hayati di Minahasa Utara
+                    </h1>
+                    <div class="mt-6 flex items-center space-x-4 text-base text-gray-600">
+                        <span>Ditulis oleh <strong class="text-gray-800">I Wayan Krisna Weda</strong></span>
+                        <span>•</span>
+                        <span>28 April 2023</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Article Content -->
+            <div class="p-8 pt-6 article-content">
+                <p>
+                    Kaki Dian menawarkan wisata edukasi bagi masyarakat untuk belajar mengenal alam dan keanekaragaman hayati yang dalam bentuk Taman Keanekaragaman Hayati (Kehati) Kaki Dian. Taman Kehati Kaki Dian letaknya masih satu kompleks dengan wisata religi Menara Kaki Dian.
+                </p>
+
+                <p>
+                    Suatu keanekaragaman hayati tidak akan lengkap jika tidak menghadirkan keragaman jenis fauna yang ada di dalamnya. Jenis-jenis burung di Taman Kehati Kaki Dian diperkirakan ada 49 jenis, 36 jenis kupu-kupu, empat jenis herpetofauna, dua jenis mamalia dan satu jenis primata yaitu tarsius.
+                </p>
+
+                <p>
+                    Jenis burung yang paling dominan dan sering terlihat di Taman Kehati Kaki Dian di antaranya adalah burung cucak kutilang atau <em class="italic text-gray-700"><code>Pycnonotus aurigaster</code></em>. Burung yang dikategorikan pemakan buah atau <em class="italic text-gray-700">frugivorus</em> ini dapat dijumpai sepanjang hari di Taman Kehati Kaki Dian dalam kelompok-kelompok kecil dan bersuara riuh.
+                </p>
+
+                <!-- Gambar dari artikel -->
+                <img src="https://images.forestdigest.com/upload/2023/20230428094916.jpg" alt="Anggrek di Taman Kehati Kaki Dian (Foto: Diah Irawati)" class="border border-gray-200" />
+
+                <p>
+                    Pemanfaatan pohon <em class="italic text-gray-700"><code>A. thurifera</code></em> sebagian besar adalah kayunya, yang digunakan untuk mebel, <em class="italic text-gray-700">plywood</em>, bahan baku kapal. Suku Wondama di Papua memanfaatkan buah dari pohon ini sebagai bahan pangan pengganti kacang hijau karena buah ini dipercaya memiliki kandungan protein, lemak dan vitamin yang jauh lebih tinggi.
+                </p>
+
+                <p>
+                    Konservasi Taman Kehati Kaki Dian perlu dukungan serta komitmen dari berbagai pihak agar dapat terus berlanjut dan membawa manfaat bagi kelestarian keragaman hayati Wallacea.
+                </p>
+
+                <h2 class="text-3xl font-bold mt-10 mb-6 text-gray-800">Apa Itu Taman Kehati?</h2>
+
+                <p>
+                    Taman kehati adalah area di luar kawasan hutan yang memiliki fungsi konservasi baik <em class="italic text-gray-700">in-situ</em> maupun <em class="italic text-gray-700">ex-situ</em> yang secara khusus ditujukan bagi jenis-jenis tumbuhan lokal yang terancam punah. Selain memiliki manfaat dalam melestarikan berbagai jenis tumbuh-tumbuhan lokal, pembangunan Taman Kehati Kaki Dian juga memiliki tujuan perlindungan mata air dan sebagai kawasan penelitian dan pendidikan.
+                </p>
+
+                <h2 class="text-3xl font-bold mt-10 mb-6 text-gray-800">Sejarah dan Pembangunan</h2>
+
+                <p>
+                    Pembangunan Taman Kehati Kaki Dian dimulai sejak 2017. Pemerintah Kabupaten Minahasa Utara bersama Lembaga Pemberdayaan Teknologi Pedesaan (LPTP) Manado, dan PT. Tirta Investama Airmadidi membangun sebuah Taman Keragaman Hayati sebagai program unggulan pelestarian lingkungan dan hutan Gunung Klabat yang menjadi sumber mata air, tidak hanya bagi warga masyarakat di Minahasa Utara namun juga bagi hampir di sebagian Kota Manado dan Bitung.
+                </p>
+
+                <p>
+                    Tahun 2021, berdiri Forum Kaki Dian yang memiliki tugas dalam mengawal pembangunan Taman Kehati Kaki Dian 3,6 hektare. Forum Kehati dimotori Dinas Lingkungan Hidup Kabupaten Minahasa Utara bersama-sama dengan Yayasan Manengkel Solidaritas.
+                </p>
+
+                <p>
+                    Pembangunan kawasan pencadangan hayati dalam bentuk taman kehati memang belum cukup populer di Sulawesi. Taman Kehati Kaki Dian pun menjadi taman kehati pertama di pulau ini. Taman Kehati Kaki Dian tidak hanya menjadi sebuah kawasan pelestarian, juga sebagai sarana penelitian dan pendidikan lingkungan.
+                </p>
+
+                <h2 class="text-3xl font-bold mt-10 mb-6 text-gray-800">Keanekaragaman Flora</h2>
+
+                <p>
+                    Pada 2017-2022, ada kegiatan eksplorasi untuk mendata jenis-jenis flora maupun fauna yang ada di Taman Kehati Kaki Dian oleh para peneliti lembaga penelitian dan universitas. Hasilnya, Taman Kehati Kaki Dian memiliki setidaknya delapan tipe vegetasi, di antaranya pohon, perdu, palem, liana atau tumbuhan merambat, bambu, pakis, herba, dan anggrek. Ada 114 spesies pohon yang telah diketahui namanya. Pada masing-masing pohon telah diberikan identitas berupa nama spesies dengan tujuan memudahkan pengunjung untuk belajar mengenal jenis-jenis pohon yang ada di dalam Taman Kehati Kaki Dian.
+                </p>
+
+                <p>
+                    Jenis pohon di Taman Kehati Kaki Dian cukup beragam, namun yang paling dominan berdasarkan jumlah individunya adalah <em class="italic text-gray-700"><code>Bischofia javanica</code></em>. Jenis pohon lainnya yang dapat ditemukan di Taman Kehati Kaki Dian adalah <em class="italic text-gray-700"><code>Pongamia pinnata</code></em>, <em class="italic text-gray-700"><code>Alstonia angustiloba</code></em>, <em class="italic text-gray-700"><code>Trema orientalis</code></em>, <em class="italic text-gray-700"><code>Cananga odorata</code></em>, <em class="italic text-gray-700"><code>Spathodea campanulata</code></em>, <em class="italic text-gray-700"><code>Ficus spp</code></em>. dan <em class="italic text-gray-700"><code>Erythrina subumbrans</code></em>.
+                </p>
+
+                <p>
+                    Taman Kehati Kaki Dian juga menjadi tempat tumbuh berbagai jenis anggrek, baik anggrek tanah maupun epipit di antaranya anggrek bulan khas Sulawesi (<em class="italic text-gray-700"><code>Phalaenopsis amabilis</code></em>), <em class="italic text-gray-700"><code>Dendrobium spp.</code></em>, <em class="italic text-gray-700"><code>Acriopsis liliifolia</code></em>, <em class="italic text-gray-700"><code>Calanthe tripilcata</code></em> dan <em class="italic text-gray-700"><code>Arundina graminifolia</code></em>. Berbagai jenis tumbuhan herba <em class="italic text-gray-700"><code>Centella asiatica</code></em>, <em class="italic text-gray-700"><code>Begonia rieckei</code></em>, <em class="italic text-gray-700"><code>Begonia hispidissima</code></em>, <em class="italic text-gray-700"><code>Stachytarpheta jamaicensis</code></em> dan <em class="italic text-gray-700"><code>Hiptis capitata</code></em>, berbagai jenis pakis seperti <em class="italic text-gray-700"><code>Asplenium nidus</code></em>, <em class="italic text-gray-700"><code>Cyathea celebicum</code></em> dan <em class="italic text-gray-700"><code>Selaginella plana</code></em>.
+                </p>
+
+                <!-- Author Info Section -->
+                <div class="author-info mt-12">
+                    <p class="font-semibold text-gray-800">I Wayan Krisna Weda</p>
+                    <p class="text-gray-600">Mahasiswa Fakultas Informatika di Universitas Klabat</p>
+                </div>
+
+            </div>
+        </article>
+    </main>
+
+    <!-- Footer Placeholder -->
+    <footer>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p>&copy; 2026 UNKLAB. BERSAMA MELESTARIKAN BUMI.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
